@@ -16,7 +16,7 @@ spec:
       containers:
       - name: python-app
         # Make sure to replace this with your actual Docker Hub username!
-        image: your-dockerhub-username/python-gitops-app:latest
+        image: dudlwy/python-gitops-app:d06a17725c30cb0307437fb00b80600eabc7c4fc
         ports:
         - containerPort: 5000
         livenessProbe:
