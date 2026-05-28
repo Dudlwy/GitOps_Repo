@@ -12,12 +12,11 @@ spec:
     metadata:
       labels:
         app: python-app
-  ---
-
-spec:
+    spec:
       containers:
       - name: python-app
-        image: YOUR_DOCKERHUB_USERNAME/python-gitops-app:latest # CI will overwrite this
+        # Make sure to replace this with your actual Docker Hub username!
+        image: your-dockerhub-username/python-gitops-app:latest
         ports:
         - containerPort: 5000
         livenessProbe:
